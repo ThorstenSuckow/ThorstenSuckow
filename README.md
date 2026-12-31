@@ -20,20 +20,20 @@ Operating at the intersection of mathematics, system architecture, and visual co
 
 ## Recent contributions
 
-- [ThorstenSuckow/helios-engine](https://github.com/ThorstenSuckow/helios-engine) - Modular C&#43;&#43;23 game engine runtime built on helios-ecs, providing worlds, systems, messaging, rendering, and platform integration. (today)
-- [ThorstenSuckow/helios-opengl](https://github.com/ThorstenSuckow/helios-opengl) - OpenGL backend modules for helios, including render passes, shader integration, framebuffers, and GPU resource handling. (1 day ago)
-- [ThorstenSuckow/helios-core](https://github.com/ThorstenSuckow/helios-core) - Reusable low-level infrastructure for cross cuttin concerns in  helios, including containers, execution utilities, logging, and shared core functiona (1 day ago)
-- [ThorstenSuckow/helios-examples](https://github.com/ThorstenSuckow/helios-examples) - C&#43;&#43;23 example projects demonstrating helios engine modules, rendering, platform integration, and ECS workflows. (3 days ago)
-- [ThorstenSuckow/helios-glfw](https://github.com/ThorstenSuckow/helios-glfw) - GLFW platform backend for helios, handling window creation, events, resize commands, contexts, and buffer swapping. (6 days ago)
+- [ThorstenSuckow/helios-engine](https://github.com/ThorstenSuckow/helios-engine) - Modular C&#43;&#43;23 game engine runtime built on helios-ecs, providing worlds, systems, messaging, rendering, and platform integration. (1 day ago)
+- [ThorstenSuckow/helios-opengl](https://github.com/ThorstenSuckow/helios-opengl) - OpenGL backend modules for helios, including render passes, shader integration, framebuffers, and GPU resource handling. (3 days ago)
+- [ThorstenSuckow/helios-core](https://github.com/ThorstenSuckow/helios-core) - Reusable low-level infrastructure for cross cuttin concerns in  helios, including containers, execution utilities, logging, and shared core functiona (3 days ago)
+- [ThorstenSuckow/helios-examples](https://github.com/ThorstenSuckow/helios-examples) - C&#43;&#43;23 example projects demonstrating helios engine modules, rendering, platform integration, and ECS workflows. (5 days ago)
+- [ThorstenSuckow/helios-glfw](https://github.com/ThorstenSuckow/helios-glfw) - GLFW platform backend for helios, handling window creation, events, resize commands, contexts, and buffer swapping. (1 week ago)
 - [ThorstenSuckow/helios-ecs](https://github.com/ThorstenSuckow/helios-ecs) - C&#43;&#43;23 module-based ECS core with typed entity handles, sparse-set storage, views, and lifecycle components. (1 week ago)
-- [ThorstenSuckow/helios-imgui](https://github.com/ThorstenSuckow/helios-imgui) - ImGui integration layer for the helios C&#43;&#43; engine, providing debug UI, overlays, log widgets, and editor-facing runtime tools. (1 week ago)
+- [ThorstenSuckow/helios-imgui](https://github.com/ThorstenSuckow/helios-imgui) - ImGui integration layer for the helios C&#43;&#43; engine, providing debug UI, overlays, log widgets, and editor-facing runtime tools. (2 weeks ago)
 - [ThorstenSuckow/thorsten.suckow-homberg.de](https://github.com/ThorstenSuckow/thorsten.suckow-homberg.de) - Personal website with curated articles on programming and software development.  (2 weeks ago)
 - [ThorstenSuckow/helios-physics](https://github.com/ThorstenSuckow/helios-physics) - Physics module for the helios engine, focused on gameplay-oriented simulation components and systems. (2 weeks ago)
 - [ThorstenSuckow/helios-thesis](https://github.com/ThorstenSuckow/helios-thesis) - Implementation and measurements for &#34;Domänenspezifische Handles zur statischen Partitionierung und konfliktarmen Ausführung einer ECS-basierten C&#43;&#43;-Game-Engine&#34; (Master’s thesis, Trier University of Applied Sciences) (3 weeks ago)
 
 ## Recent Releases
 
-- [ThorstenSuckow/helios-thesis](https://github.com/ThorstenSuckow/helios-thesis) ([master-thesis](https://github.com/ThorstenSuckow/helios-thesis/releases/tag/master-thesis), 4 weeks ago) - Implementation and measurements for &#34;Domänenspezifische Handles zur statischen Partitionierung und konfliktarmen Ausführung einer ECS-basierten C&#43;&#43;-Game-Engine&#34; (Master’s thesis, Trier University of Applied Sciences)
+- [ThorstenSuckow/helios-thesis](https://github.com/ThorstenSuckow/helios-thesis) ([master-thesis](https://github.com/ThorstenSuckow/helios-thesis/releases/tag/master-thesis), 1 month ago) - Implementation and measurements for &#34;Domänenspezifische Handles zur statischen Partitionierung und konfliktarmen Ausführung einer ECS-basierten C&#43;&#43;-Game-Engine&#34; (Master’s thesis, Trier University of Applied Sciences)
 - [ThorstenSuckow/helios-physics](https://github.com/ThorstenSuckow/helios-physics) ([master-thesis](https://github.com/ThorstenSuckow/helios-physics/releases/tag/master-thesis), 1 month ago) - Physics module for the helios engine, focused on gameplay-oriented simulation components and systems.
 - [ThorstenSuckow/helios-opengl](https://github.com/ThorstenSuckow/helios-opengl) ([master-thesis](https://github.com/ThorstenSuckow/helios-opengl/releases/tag/master-thesis), 1 month ago) - OpenGL backend modules for helios, including render passes, shader integration, framebuffers, and GPU resource handling.
 - [ThorstenSuckow/helios-math](https://github.com/ThorstenSuckow/helios-math) ([master-thesis](https://github.com/ThorstenSuckow/helios-math/releases/tag/master-thesis), 1 month ago) - Lightweight C&#43;&#43;23 math module collection for vectors, matrices, transforms, and numeric utilities used by helios.
@@ -49,7 +49,7 @@ Operating at the intersection of mathematics, system architecture, and visual co
 - [Measurement Anomalies in an Entity Component System](https://thorsten.suckow-homberg.de/blog/measurement-anomalies-in-ecs) (2 weeks ago)
 - [ECS as a Relational Model](https://thorsten.suckow-homberg.de/blog/ecs-as-a-relational-model) (3 months ago)
 - [helios - Exploratory Development of an ECS-based Game Engine](https://thorsten.suckow-homberg.de/blog/exploratory-development-of-an-ecs-based-game-engine) (8 months ago)
-- [helios - A High-Level Overview of the Game Loop Architecture](https://thorsten.suckow-homberg.de/blog/high-level-overview-of-the-game-loop-architecture) (11 months ago)
+- [helios - A High-Level Overview of the Game Loop Architecture](https://thorsten.suckow-homberg.de/blog/high-level-overview-of-the-game-loop-architecture) (1 year ago)
 - [Manifesto for AI-Augmented Software Craftsmanship](https://thorsten.suckow-homberg.de/blog/manifesto-for-ai-augmented-software-craftsmanship) (1 year ago)
 - [From Camera to Clip Space - Derivation of the Projection Matrices](https://thorsten.suckow-homberg.de/blog/from-camera-to-clip-space-derivation-of-the-projection-matrices) (1 year ago)
 - [Model Matrix: Rotation - World vs. Local Origin](https://thorsten.suckow-homberg.de/blog/model-matrix-rotation-world-vs-lLocal-origin) (1 year ago)
